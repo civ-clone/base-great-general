@@ -44,7 +44,7 @@ player has enough, and the General's aura. Importing it registers nothing.
   more, whatever style the other kinds use, and no other kind does.
 - **Birth** (`checkForGreatGeneral`): when a player's points reach it, a General is born with no home city where the
   winner stood, if the winner is a land unit still standing there (`mayBeBornWith`: not an aircraft) and that is land
-  no other player holds, or else in the player's city nearest it in moves (`birthplaceOf`), and counted with
+  with no other player's city or units on it, or else in the player's city nearest it in moves (`birthplaceOf`), and counted with
   core-great-person's `greatPeopleBorn`. As many are born as the points cover, each raising the next threshold (at most
   `MOST_AT_ONCE`); points over stay. `GreatPersonBorn` is processed with the city it was born in or nearest. A player
   with no city keeps their points, and has the General at the start of the first turn they have one (`birthRules`); the
